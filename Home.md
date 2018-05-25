@@ -39,11 +39,11 @@ Once instantiated, the ``Docker`` instance is quite intuitive:
 ```java
     final Containers containers = docker.containers();//Containers API.
     
-for(final Container ctn : containers) {//iterate over all containers, with the default filters.
+    for(final Container ctn : containers) {//iterate over all containers, with the default filters.
         System.out.printlng(ctn);//Container implements JsonObject and contains the Json returned by List-Containers operation
     }
 
-    final Container created = containers.create("hello-world");//overloaded, so you can also pass the name and/or 
+    final Container created = containers.create("hello-world");//overloaded, so you can also pass the name and/or JsonObject config 
     System.out.println(created);//created JsonObject contains just the ``Id`` and ``Warnings``
 
     JsonObject config for the created container.
