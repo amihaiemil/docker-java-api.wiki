@@ -1,9 +1,9 @@
 # docker-java-api wiki
 
 ## Principles:
+- **encapsulation** (everything is hidden behind interfaces)
 - **no getters/setters**
 - **immutability**
-- **encapsulation **(everything is hidden behind interfaces)
 - fluency
 - no null references
 - fail-fast:
@@ -18,12 +18,12 @@
 You are supposed to use this client to comunicate with either a local Docker daemon, or a remote one:
 
 ```java
+//LocalDocker and RemoteDocker are the only entry points of the API.
+
 final Docker docker = new LocalDocker(
     new File("/var/run/docker.sock")
 );
-
 //or
-
 final Docker docker = new RemoteDocker(/*tbd in future versions*/);
 
 boolean available = docker.ping();
