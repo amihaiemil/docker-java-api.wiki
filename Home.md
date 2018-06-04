@@ -44,9 +44,8 @@ Once instantiated, the ``Docker`` instance is quite intuitive:
     }
 
     final Container created = containers.create("hello-world");//overloaded, so you can also pass the name and/or JsonObject config 
-    System.out.println(created);//created JsonObject contains just the ``Id`` and ``Warnings``
+    System.out.println(created);//created JsonObject contains just the ``Id`` and ``Warnings`` JsonObject config for the created container.
 
-    JsonObject config for the created container.
     final JsonObject details = created.inspect();
     created.start();
     created.stop();
@@ -68,8 +67,8 @@ Once instantiated, the ``Docker`` instance is quite intuitive:
     final Image created = images.create(...);
     final JsonObject details = created.inspect();
     created.tag("repo", "name");
-    created.delete();//delete the image 
     created.history();//get the history of this image.
+    created.delete();//delete the image 
 ```
 
 ### Swarm
