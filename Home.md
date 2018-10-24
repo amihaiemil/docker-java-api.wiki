@@ -10,7 +10,7 @@
     - If it receives any HTTP response that does not have the expected status code, it throws [UnexpectedResponseException](https://github.com/amihaiemil/docker-java-api/blob/master/src/main/java/com/amihaiemil/docker/UnexpectedResponseException.java) (runtime exception)
     - Other exceptional case represents ``IOException`` and this should indicate that there is a real networking problem, not a business problem with the API
 
-- **polimorphism**: 
+- **polymorphism**: 
     - All the API resources (``Container``, ``Image`` etc) represent their entities operations (as seen bellow) and are also implementing ``JsonObject``, **they hold the Json representation returned by the API at the moment of the object's creation** (see examples and comments bellow). 
  
 ## Usage:
