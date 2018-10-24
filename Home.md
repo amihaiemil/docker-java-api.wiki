@@ -1,5 +1,14 @@
 # docker-java-api wiki
 
+## What it is:
+
+It is a Java library for the Docker Engine API. It is the equivalent of the ``docker`` command-line client, for Java applications.
+
+Unlike other docker clients for Java, this one aims to be as lightweight as possible, with as few transitive dependencies as possible and it should cause absolutely no runtime conflicts with other frameworks or platforms like Java EE. 
+
+One other target is that this library should be a true API, not an SDK. Read [this (http://www.amihaiemil.com/2018/03/10/java-api-for-docker.html) blog post for more details.
+
+
 ## Principles:
 - **encapsulation** (everything is hidden behind interfaces)
 - **no getters/setters**
