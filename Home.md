@@ -39,7 +39,11 @@ Once instantiated, the ``Docker`` instance is quite intuitive:
 ```java
     final Containers containers = docker.containers();//Containers API.
     
-    for(final Container ctn : containers) {//iterate over all containers, with the default filters.
+    for(final Container ctn : containers) {//iterate over the running containers, with the default filters.
+        System.out.printlng(ctn);//Container implements JsonObject and contains the Json returned by List-Containers operation
+    }
+
+    for(final Container ctn : containers.all()) {//iterate over all the containers (not only the running ones), with the default filters.
         System.out.printlng(ctn);//Container implements JsonObject and contains the Json returned by List-Containers operation
     }
 
