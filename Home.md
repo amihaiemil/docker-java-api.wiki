@@ -20,7 +20,7 @@ One other target is that this library should be a true API, not an SDK. Read [th
     - Other exceptional case represents ``IOException`` and this should indicate that there is a real networking problem, not a business problem with the API
 
 - **polymorphism**: 
-    - All the API resources (``Container``, ``Image`` etc) represent their entities operations (as seen bellow) and are also implementing ``JsonObject``, **they hold the Json representation returned by the API at the moment of the object's creation** (see examples and comments bellow). 
+    - All the API resources (``Container``, ``Image`` etc) represent their entities' operations (as seen bellow) and are also implementing ``JsonObject``. **They hold the Json representation returned by the API at the moment of the object's creation** (see examples and comments bellow). 
  
 ## Usage:
 
