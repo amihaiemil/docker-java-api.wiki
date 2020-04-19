@@ -1,4 +1,4 @@
-# Documentation of docker-java-api
+# Documentation
 
 Welcome to the documentation Wiki of docker-java-api. Here is what we have:
 
