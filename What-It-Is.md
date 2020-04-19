@@ -1,6 +1,6 @@
 ## What is it?
 
-It is a Java library for the Docker Engine API. It is the equivalent of the ``docker`` command-line client, for Java applications.
+It is a Java 8 library for the Docker Engine API. It is the equivalent of the ``docker`` command-line client, for Java applications.
 
 Unlike other docker clients for Java, this one aims to be as lightweight as possible, with as few transitive dependencies as possible and it should cause absolutely no runtime conflicts with other frameworks or platforms like Java EE. 
 
