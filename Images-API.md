@@ -29,7 +29,7 @@ final Image imported = images.import(
 ```
 
 ## Iterate Over Images
-``Images`` imlements ``Iterable<Image>``. To iterate over all images in the Docke Engine (no filters applied), just use:
+``Images`` implements ``Iterable<Image>``. To iterate over all images in the Docke Engine (no filters applied), just use:
 ```java
 for(final Image img : images) {
 //...
