@@ -18,5 +18,5 @@ Here is what we have:
 * Swarm API
 * DockerSystem API
 * Plugins API
-* Last Resort: Access The Underlying HttpClient
+* **Last Resort:** Access The Underlying HttpClient
     - We allow access to the underlying HttpClient via ``Docker.httpClient()``. This way, you have a configured client to make your own HTTP Requests, in case they are not yet covered by the library.
