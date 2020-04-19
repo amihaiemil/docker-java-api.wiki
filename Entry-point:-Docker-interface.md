@@ -8,7 +8,7 @@ There are two classes implementing the ``Docker`` interface, which you can insta
 
 ## Class UnixDocker:
 
-[UnixDocker](https://github.com/amihaiemil/docker-java-api/blob/master/src/main/java/com/amihaiemil/docker/UnixDocker.java) - use this if you are on Linux (Ubuntu, MaxOS etc) and want to access the **local** Docker Engine (you connect to it via a **UNIX Socket** which you pass in as a ``File``):
+[UnixDocker](https://github.com/amihaiemil/docker-java-api/blob/master/src/main/java/com/amihaiemil/docker/UnixDocker.java) - use this if you are on Linux (Ubuntu, MacOS etc) and want to access the **local** Docker Engine (you connect to it via a **UNIX Socket** which you pass in as a ``File``):
 
 ```java
 final Docker docker = new UnixDocker(
