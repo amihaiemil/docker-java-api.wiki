@@ -6,7 +6,8 @@ final Images images = docker.images();
 ```
 * [Pull an Image](https://github.com/amihaiemil/docker-java-api/wiki/Images-API#pull-an-image)
 * [Import an Image](https://github.com/amihaiemil/docker-java-api/wiki/Images-API#import-an-image)
-* [Work With An Image]()
+* [Iterate Over Images](https://github.com/amihaiemil/docker-java-api/wiki/Images-API#iterate-over-images)
+* [Work With An Image](https://github.com/amihaiemil/docker-java-api/wiki/Images-API#work-with-an-image)
 * [Import Images from Tar File](https://github.com/amihaiemil/docker-java-api/wiki/Images-API#import-images-from-tar-file)
 * [Delete (prune) Unused Images](https://github.com/amihaiemil/docker-java-api/wiki/Images-API#delete-prune-unused-images)
 * [Filter Images](https://github.com/amihaiemil/docker-java-api/wiki/Images-API#filter-images)
@@ -25,6 +26,14 @@ final Image imported = images.import(
     new URL("http://example.com/exampleimage.tgz"),
     "hello-world"
 );
+```
+
+## Iterate Over Images
+``Images`` imlements ``Iterable<Image>``. To iterate over all images in the Docke Engine (no filters applied), just use:
+```java
+for(final Image img : images) {
+//...
+}
 ```
 
 ## Work With An Image
