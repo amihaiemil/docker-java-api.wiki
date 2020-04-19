@@ -36,7 +36,7 @@ The library is implemented using the following:
 
 * [Apache HttpClient](https://hc.apache.org/httpcomponents-client-ga/) (current version in use: ``4.5.5``)
 * [jns-unixsocket](https://github.com/jnr/jnr-unixsocket) -- for Unix Sockets in Java. You can exclude this dependency if you are not using ``UnixDocker``
-* [JSON-P (JSR 374)](https://javaee.github.io/jsonp/index.html) for JSON Processing. **You need to add an implementation of it in your classpath, otherwise the library won't work.** It does not come transitively because most developers are already using Java EE APIs so, chances are it is already in their classpath. If you have no idea what this means, just add the following dependency to your pom.xml:
+* [JSON-P (JSR 374)](https://javaee.github.io/jsonp/index.html) for JSON Processing. **You need to add an implementation of JSON-P to your classpath, otherwise the library won't work.** It does not come transitively because most developers are already using Java EE APIs so, chances are it is already in their classpath. If you have no idea what this means, just add the following dependency to your pom.xml:
 
     ```xml
       <dependency>
