@@ -24,7 +24,7 @@ final Docker docker = new UnixDocker(
 final Docker docker = new TcpDocker(URI.create("https://my.dockerengine.io"));
 ```
 
-You can also use ``TcpDocker`` to communicate with a local Docker, as long as it is configured to work with TCP instead of Unix socket (i.e. on Windows).
+You can also use ``TcpDocker`` to communicate with the localhost Docker, as long as it is configured to work with TCP instead of Unix socket (i.e. on Windows).
 
 ## Multiple constructors
 
