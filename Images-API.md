@@ -4,12 +4,12 @@
 final Docker docker = ...;
 final Images images = docker.images();
 ```
-* [Pull an Image](https://github.com/amihaiemil/docker-java-api/wiki/_new#pull-an-image)
-* [Import an Image](https://github.com/amihaiemil/docker-java-api/wiki/Images-API/_edit#import-an-image)
-* [Import Images from Tar File](https://github.com/amihaiemil/docker-java-api/wiki/_new#import-images-from-tar-file)
-* [Delete (prune) Unused Images](https://github.com/amihaiemil/docker-java-api/wiki/Images-API/_edit#delete-prune-unused-images)
-* [Filter Images](https://github.com/amihaiemil/docker-java-api/wiki/Images-API/_edit#filter-images)
-* [Get Parent Docker]()
+* [Pull an Image](https://github.com/amihaiemil/docker-java-api/wiki/Images-API#pull-an-image)
+* [Import an Image](https://github.com/amihaiemil/docker-java-api/wiki/Images-API#import-an-image)
+* [Import Images from Tar File](https://github.com/amihaiemil/docker-java-api/wiki/Images-API#import-images-from-tar-file)
+* [Delete (prune) Unused Images](https://github.com/amihaiemil/docker-java-api/wiki/Images-API#delete-prune-unused-images)
+* [Filter Images](https://github.com/amihaiemil/docker-java-api/wiki/Images-API#filter-images)
+* [Get Parent Docker](https://github.com/amihaiemil/docker-java-api/wiki/Images-API#get-parent-docker)
 
 ## Pull an Image
 This will pull an image, from the Registry, to the Docker Engine.
