@@ -1,7 +1,7 @@
 # Docker Interface
 
 The library has only **one Entry Point**: the ``Docker`` interface. 
-This interface gives you further access to all the sub-APIs of Docker, as well as
+This interface gives you further access to all APIs of Docker, as well as
 miscellaneous API endpoints such as ``ping``.
 
 There are two classes implementing the ``Docker`` interface, which you can instantiate (these are the only public classes in the whole library!):
