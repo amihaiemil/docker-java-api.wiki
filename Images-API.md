@@ -6,6 +6,7 @@ final Images images = docker.images();
 ```
 * [Pull an Image](https://github.com/amihaiemil/docker-java-api/wiki/Images-API#pull-an-image)
 * [Import an Image](https://github.com/amihaiemil/docker-java-api/wiki/Images-API#import-an-image)
+* [Work With An Image]()
 * [Import Images from Tar File](https://github.com/amihaiemil/docker-java-api/wiki/Images-API#import-images-from-tar-file)
 * [Delete (prune) Unused Images](https://github.com/amihaiemil/docker-java-api/wiki/Images-API#delete-prune-unused-images)
 * [Filter Images](https://github.com/amihaiemil/docker-java-api/wiki/Images-API#filter-images)
@@ -24,6 +25,21 @@ final Image imported = images.import(
     new URL("http://example.com/exampleimage.tgz"),
     "hello-world"
 );
+```
+
+## Work With An Image
+
+An ``Image`` represents the Image JSON resource in Docker as well as the API endpoints performing on this resource. ``Image`` implements ``javax.json.JsonObject`` and holds the JSON representation accurate at the moment of its instantiation.
+
+Once you have an ``Image``, here's what you can do with it:
+
+```java
+final Image image = ...;
+final Container running = image.run();           //run a Container from it.
+final JsonObject inspection = image.inspect();   //get the latest JSON inspection
+final Iterable<Image> history = image.history(); //get its History
+image.tag("repo", "name");                       //tag the Image
+image.delete();                                  //delete it
 ```
 
 ## Import Images from Tar File
