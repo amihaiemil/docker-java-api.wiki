@@ -6,7 +6,8 @@ final Containers containers = docker.containers();
 ```
 * [Iterate Running Containers](https://github.com/amihaiemil/docker-java-api/wiki/Containers-API#iterate-running-containers)
 * [Iterate All Containers](https://github.com/amihaiemil/docker-java-api/wiki/Containers-API#iterate-all-containers)
-* [Multiple Create Methods]()
+* [Multiple Create Methods](https://github.com/amihaiemil/docker-java-api/wiki/Containers-API#multiple-create-methods)
+* [Filter Containers](https://github.com/amihaiemil/docker-java-api/wiki/Containers-API#filter-containers)
 
 ## Iterate Running Containers
 You can iterate over all of the running containers like this:
@@ -34,9 +35,20 @@ final Container c3 = containers.create(JsonObject)
 final Container c4 = containers.create("containerName", JsonObject)
 
 ```
-Of course, a more elegant solution is to use the Images API to [pull an Image](https://github.com/amihaiemil/docker-java-api/wiki/Images-API#pull-an-image) and run the container from it:
+Of course, if you need a running Container, a more elegant solution is to use the Images API to [pull an Image](https://github.com/amihaiemil/docker-java-api/wiki/Images-API#pull-an-image) and run the container from it:
 
 ```java
 final Image img = ...;
 final Container container = img.run();
+```
+
+## Filter Containers
+You can use the ``filter(Map)`` method to filter the Containers:
+
+```java
+final Containers original = docker.containers;
+final Containers filtered = original.filter(...);//multiple calls to filter will use all specified filters.
+for(final Container ctn : filtered.all()) {
+    //filtered containers here
+}
 ```
