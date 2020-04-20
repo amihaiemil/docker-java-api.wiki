@@ -49,6 +49,7 @@ final JsonObject inspection = image.inspect();   //get the latest JSON inspectio
 final Iterable<Image> history = image.history(); //get its History
 image.tag("repo", "name");                       //tag the Image
 image.delete();                                  //delete it
+...
 ```
 
 ## Import Images from Tar File
