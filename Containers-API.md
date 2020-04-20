@@ -25,6 +25,28 @@ for(final Container running : containers.all()) {
 }
 ```
 
+## Work With A Container
+
+An ``Container`` represents the Container JSON resource in Docker as well as the API endpoints performing on this resource. ``Container`` implements ``javax.json.JsonObject`` and holds the JSON representation accurate at the moment of its instantiation.
+
+Once you have an ``Container``, here's what you can do with it:
+
+```java
+final Container container = ...;
+final JsonObject inspection = container.inspect();
+final Logs loges = container.logs();
+container.start();
+container.stop();                                   
+container.kill();
+container.restart();
+container.rename("newName");
+container.pause();
+container.unpause();
+container.waitOn("not-running"|"next-exit"|"removed");
+container.remove();
+...
+```
+
 ## Multiple Create Methods
 You can create a Container by giving it the image's ``String`` name or by giving it a whole [JsonObject config](https://docs.docker.com/engine/api/v1.40/#operation/ContainerCreate) object while specifying a name for it or not.
 
