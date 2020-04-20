@@ -45,7 +45,7 @@ final Container container = img.run();
 
 ## Work With A Container
 
-An ``Container`` represents the Container JSON resource in Docker as well as the API endpoints performing on this resource. ``Container`` implements ``javax.json.JsonObject`` and holds the JSON representation accurate at the moment of its instantiation.
+A ``Container`` represents the Container JSON resource in Docker as well as the API endpoints performing on this resource. ``Container`` implements ``javax.json.JsonObject`` and holds the JSON representation accurate at the moment of its instantiation.
 
 Once you have an ``Container``, here's what you can do with it:
 
