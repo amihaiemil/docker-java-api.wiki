@@ -26,6 +26,23 @@ for(final Container running : containers.all()) {
 }
 ```
 
+## Multiple Create Methods
+You can create a Container by giving it the image's ``String`` name or by giving it a whole [JsonObject config](https://docs.docker.com/engine/api/v1.40/#operation/ContainerCreate) object while specifying a name for it or not.
+
+```java
+final Container c1 = containers.create("hello-world")
+final Container c2 = containers.create("containerName", "hello-world")
+final Container c3 = containers.create(JsonObject)
+final Container c4 = containers.create("containerName", JsonObject)
+
+```
+Of course, if you need a running Container, a more elegant solution is to use the Images API to [pull an Image](https://github.com/amihaiemil/docker-java-api/wiki/Images-API#pull-an-image) and run the container from it:
+
+```java
+final Image img = ...;
+final Container container = img.run();
+```
+
 ## Work With A Container
 
 An ``Container`` represents the Container JSON resource in Docker as well as the API endpoints performing on this resource. ``Container`` implements ``javax.json.JsonObject`` and holds the JSON representation accurate at the moment of its instantiation.
@@ -46,23 +63,6 @@ container.unpause();
 container.waitOn("not-running"|"next-exit"|"removed");
 container.remove();
 ...
-```
-
-## Multiple Create Methods
-You can create a Container by giving it the image's ``String`` name or by giving it a whole [JsonObject config](https://docs.docker.com/engine/api/v1.40/#operation/ContainerCreate) object while specifying a name for it or not.
-
-```java
-final Container c1 = containers.create("hello-world")
-final Container c2 = containers.create("containerName", "hello-world")
-final Container c3 = containers.create(JsonObject)
-final Container c4 = containers.create("containerName", JsonObject)
-
-```
-Of course, if you need a running Container, a more elegant solution is to use the Images API to [pull an Image](https://github.com/amihaiemil/docker-java-api/wiki/Images-API#pull-an-image) and run the container from it:
-
-```java
-final Image img = ...;
-final Container container = img.run();
 ```
 
 ## Filter Containers
