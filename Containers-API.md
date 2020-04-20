@@ -7,6 +7,7 @@ final Containers containers = docker.containers();
 * [Iterate Running Containers](https://github.com/amihaiemil/docker-java-api/wiki/Containers-API#iterate-running-containers)
 * [Iterate All Containers](https://github.com/amihaiemil/docker-java-api/wiki/Containers-API#iterate-all-containers)
 * [Multiple Create Methods](https://github.com/amihaiemil/docker-java-api/wiki/Containers-API#multiple-create-methods)
+* [Work With A Container](https://github.com/amihaiemil/docker-java-api/wiki/Containers-API#work-with-a-container)
 * [Filter Containers](https://github.com/amihaiemil/docker-java-api/wiki/Containers-API#filter-containers)
 
 ## Iterate Running Containers
@@ -34,7 +35,7 @@ Once you have an ``Container``, here's what you can do with it:
 ```java
 final Container container = ...;
 final JsonObject inspection = container.inspect();
-final Logs loges = container.logs();
+final Logs logs = container.logs();
 container.start();
 container.stop();                                   
 container.kill();
