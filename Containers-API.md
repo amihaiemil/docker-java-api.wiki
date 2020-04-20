@@ -4,8 +4,9 @@
 final Docker docker = ...;
 final Containers containers = docker.containers();
 ```
-* [Iterate Running Containers](https://github.com/amihaiemil/docker-java-api/wiki/#iterate-running-containers)
-* [Iterate All Containers]()
+* [Iterate Running Containers](https://github.com/amihaiemil/docker-java-api/wiki/Containers-API#iterate-running-containers)
+* [Iterate All Containers](https://github.com/amihaiemil/docker-java-api/wiki/Containers-API#iterate-all-containers)
+* [Multiple Create Methods]()
 
 ## Iterate Running Containers
 You can iterate over all of the running containers like this:
@@ -21,4 +22,21 @@ You can iterate over all containers like this:
 for(final Container running : containers.all()) {
 //...
 }
+```
+
+## Multiple Create Methods
+You can create a Container by giving it the image's ``String`` name or by giving it a whole [JsonObject config](https://docs.docker.com/engine/api/v1.40/#operation/ContainerCreate) object while specifying a name for it or not.
+
+```java
+final Container c1 = containers.create("hello-world")
+final Container c2 = containers.create("containerName", "hello-world")
+final Container c3 = containers.create(JsonObject)
+final Container c4 = containers.create("containerName", JsonObject)
+
+```
+Of course, a more elegant solution is to use the Images API to [pull an Image](https://github.com/amihaiemil/docker-java-api/wiki/Images-API#pull-an-image) and run the container from it:
+
+```java
+final Image img = ...;
+final Container container = img.run();
 ```
