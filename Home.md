@@ -9,7 +9,7 @@ Here is what we have:
 * [What it is/Raison d'etre](https://github.com/amihaiemil/docker-java-api/wiki/What-It-Is)
 * [Entry point: the Docker Interface](https://github.com/amihaiemil/docker-java-api/wiki/Entry-point:-Docker-interface)
 * [Images API](https://github.com/amihaiemil/docker-java-api/wiki/Images-API)
-* Containers API
+* [Containers API](https://github.com/amihaiemil/docker-java-api/wiki/Containers-API)
 * Networks API
 * Volumes API
 * Execs API
